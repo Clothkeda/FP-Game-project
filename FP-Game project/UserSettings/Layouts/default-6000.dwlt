@@ -168,8 +168,8 @@ MonoBehaviour:
     y: 0
     width: 602.4
     height: 367.2
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 16}
   m_Panes:
   - {fileID: 16}
@@ -194,8 +194,8 @@ MonoBehaviour:
     y: 367.2
     width: 602.4
     height: 349.59998
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 17}
   m_Panes:
   - {fileID: 17}
@@ -377,7 +377,7 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: -2448
+  m_LastSelectedObjectID: -2564
 --- !u!114 &14
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1329,9 +1329,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: -0.09197051, y: 0.8222206, z: -0.13894817, w: -0.5442316}
   m_Size:
-    m_Target: 13.155682
+    m_Target: 15.404779
     speed: 2
-    m_Value: 13.155682
+    m_Value: 15.404779
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1510,12 +1510,11 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: -2448
+      - m_Data: -2564
       m_LastClickedID:
-        m_Data: -2448
+        m_Data: -2564
       m_ExpandedIDs:
-      - m_Data: -2448
-      - m_Data: -1296
+      - m_Data: -1298
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1589,7 +1588,8 @@ MonoBehaviour:
     m_ShowAllHits: 0
     m_SkipHidden: 0
     m_SearchArea: 1
-    m_Folders: []
+    m_Folders:
+    - Assets/Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1611,8 +1611,9 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 45590
-    - m_Data: 45592
+    - m_Data: 45660
+    - m_Data: 45662
+    - m_Data: 45664
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1641,13 +1642,14 @@ MonoBehaviour:
   m_AssetTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: -2448
+    - m_Data: -2564
     m_LastClickedID:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 45590
-    - m_Data: 45592
+    - m_Data: 45660
+    - m_Data: 45662
+    - m_Data: 45664
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1675,8 +1677,8 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: -2448
-    m_LastClickedInstanceID: -2448
+    - m_Data: -2564
+    m_LastClickedInstanceID: -2564
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
@@ -1753,7 +1755,7 @@ MonoBehaviour:
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
   m_LastInspectedObjectInstanceID: -1
-  m_LastVerticalScrollValue: 490.79993
+  m_LastVerticalScrollValue: 429.60004
   m_GlobalObjectId: 
   m_InspectorMode: 0
   m_LockTracker:
