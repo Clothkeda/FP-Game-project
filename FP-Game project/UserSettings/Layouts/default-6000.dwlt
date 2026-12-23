@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 772.8
   m_ShowMode: 4
-  m_Title: "\u5C42\u7EA7"
+  m_Title: "\u9879\u76EE"
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -222,8 +222,8 @@ MonoBehaviour:
     y: 0
     width: 290.39996
     height: 716.8
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 202, y: 226}
+  m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 18}
   m_Panes:
   - {fileID: 18}
@@ -275,8 +275,8 @@ MonoBehaviour:
     y: 0
     width: 335.19995
     height: 716.8
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 20}
   m_Panes:
   - {fileID: 20}
@@ -1329,9 +1329,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: -0.09197051, y: 0.8222206, z: -0.13894817, w: -0.5442316}
   m_Size:
-    m_Target: 7.173789
+    m_Target: 7.7864623
     speed: 2
-    m_Value: 7.173789
+    m_Value: 7.45116
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1510,11 +1510,11 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: 45580
+      - m_Data: 41442
       m_LastClickedID:
-        m_Data: 45580
+        m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -1296
+      - m_Data: -45200
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1600,7 +1600,7 @@ MonoBehaviour:
   m_StartGridSize: 64
   m_LastFolders: []
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: D:\GIT\FP-Game\FP-Game project
+  m_LastProjectPath: D:\GIT\FP-Game-project\FP-Game project
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
@@ -1609,10 +1609,7 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_Data: 0
-    m_ExpandedIDs:
-    - m_Data: 0
-    - m_Data: 45660
-    - m_Data: 45662
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1641,13 +1638,13 @@ MonoBehaviour:
   m_AssetTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 45580
+    - m_Data: 41442
     m_LastClickedID:
-      m_Data: 0
+      m_Data: 41442
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 45660
-    - m_Data: 45662
+    - m_Data: 61102
+    - m_Data: 61146
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1675,8 +1672,8 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: 45580
-    m_LastClickedInstanceID: 45580
+    - m_Data: 41442
+    m_LastClickedInstanceID: 41442
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
